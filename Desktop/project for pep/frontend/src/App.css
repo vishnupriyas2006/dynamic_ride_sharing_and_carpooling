@@ -1,0 +1,175 @@
+body {
+    background-color: #242424;
+    color: white;
+    font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* Home Page Styles */
+.home-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #646cff;
+    /* Vite purple or your brand color */
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    background: transparent;
+    border: 1px solid #646cff;
+    color: #646cff;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.nav-btn.primary {
+    background: #646cff;
+    color: white;
+}
+
+.nav-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.hero-section {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.role-selection {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.role-card {
+    background: #333;
+    padding: 40px;
+    border-radius: 12px;
+    cursor: pointer;
+    width: 250px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.role-card:hover {
+    background: #444;
+    border-color: #646cff;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.role-card h2 {
+    color: #646cff;
+    margin-bottom: 10px;
+}
+
+/* Auth Pages */
+.auth-container {
+    max-width: 400px;
+    margin: 50px auto;
+    background: #333;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.auth-container h2 {
+    color: #646cff;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    background: #444;
+    color: white;
+    box-sizing: border-box;
+    /* Fix padding issue */
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #646cff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background: #535bf2;
+}
+
+.switch-auth {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.switch-auth span {
+    color: #646cff;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.back-btn {
+    background: transparent;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    float: left;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+}

@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    background-color: #f3f4f6;
+    /* Start with a lighter background for modern feel, or keep dark if preferred */
+    font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
